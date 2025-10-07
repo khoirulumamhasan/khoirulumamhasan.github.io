@@ -1,0 +1,734 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+ section {
+    padding: 20px 0;
+    border-bottom: 1px solid#808080;
+ }
+ section + section {
+    margin-top: 25px;
+}
+
+/* Bagian NAVIGATION BAR */
+.navbarContain {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 0 40px;
+   height: 70px;
+   background: linear-gradient(50deg, #e4e4e4,#333);
+   box-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+   position: relative;
+}
+
+/* menu toggle */
+.menu-toggle {
+    display: none;
+}
+
+.menu-toggle i.fa-xmark {
+    display: none;
+}
+
+.menu-toggle.active i.fa-bars {
+    display: none;
+}
+
+.menu-toggle.active i.fa-xmark {
+    display: inline;
+}
+
+.menu-toggle {
+    color: #111;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.menu-toggle.active {
+    transform: rotate(180deg);
+}
+
+.navbarContain h1 {
+    margin: 0;
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.ulNavbar {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    font-size: x-large;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.ulNavbar a {
+    text-decoration: none;
+    color: #eeeeee;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.ulNavbar a.active {
+    color: #070707;
+}
+.ulNavbar a:hover{
+    color: #070707;
+}
+
+/* Bagian HOME PAGE */
+.homeContent {
+    text-align: left;
+    background-image: url('bghome.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #eeeeee;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding : 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.homeWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.homeText h1, h2, h3 {
+    margin: 0 0 10px 0;
+}
+.homeText h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.homeText h3 {
+    font-style: oblique;
+}
+.homeBtnGroup {
+    margin-top: 20px;
+}
+.homeLeftColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.profilePict {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 4);
+}
+.btnGroup {
+    display: flex;
+    gap: 15px;
+}
+.btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 675;
+    transition: 0.3s;
+}
+.downloadBtn {
+    background-color:#e4e4e4;
+    color: #070707;
+}
+.contactBtn {
+    background-color:#e4e4e4;
+    color: #070707;
+}
+.btn:hover {
+    background-color: #070707;
+    color: #e4e4e4;
+}
+
+/* Bagian CONTACT PAGE */
+#aboutPage {
+    background: linear-gradient(to bottom, rgba(255, 255,255, 0.9), #f9f9f9),
+    url('b11.jpg') center/cover no-repeat;
+
+    background-image: url('b11.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.aboutContent {
+    max-width: 700px;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0,3);
+    text-align: center;
+    color: #070707;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Bagian My Skils & Experience Section */
+.stripFrame {
+    position: absolute;
+    top: 20%;
+    left: 0;
+    width: 100%;
+    height: 55%;
+    background: url('bg13.jpg');
+    opacity: 0.92;
+    z-index: 0;
+    pointer-events: none;
+}
+#skill-Experience {
+    position: relative;
+    background: linear-gradient(135deg, #f1f1f1, #e6e6e6);
+    padding: 60px 20px;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#skill-Experience .contentSE {
+    position: relative;
+    z-index: 1;
+}
+.contentSE {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+.card {
+    background: rgba(255, 255, 255,0.97);
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 1);
+    padding: 30px;
+    flex: 1 1 300px;
+    max-width: 500px;
+    text-align: left;
+}
+.card h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #070707;
+}
+.card ul {
+    list-style: disc inside;
+    line-height: 1.6;
+    color: #333;
+}
+.card ul li {
+    margin-bottom: 10px;
+}
+
+/* My Experience Detail */
+.experienceItem {
+    margin-bottom: 25px;
+}
+.experienceHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+.experienceRole {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.experienceRole strong {
+    font-size: 1.2rem;
+    color: #070707;
+}
+.company {
+    font-size: 1rem;
+    color: #555;
+    font-weight: 500;
+}
+.experiencePeriod {
+    font-size: 0.95rem;
+    color:#333 ;
+    font-style: italic;
+}
+.experienceTasks {
+    list-style: disc inside;
+    margin-top: 8px;
+    line-height: 1.6;
+    color: #333;
+}
+.experienceTasks li {
+    margin-bottom: 6px;
+}
+
+/* Bagian Section Project Page */
+#projectPage {
+    background: linear-gradient(180deg, #f8f8f8, #e8e8e8);
+    padding: 60px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.projectContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+.projectTitle {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #070707;
+}
+.projectGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 30px;
+}
+.projectCard {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+.projectCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0,25);
+}
+.projectCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+.projectCard h3 {
+    font-size: 1.3rem;
+    margin: 15px 20px 10px;
+    color: #070707;
+}
+.projectCard p {
+    margin: 0 20px 20px;
+    color: #333;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+/* Bagian Section Tools Page */
+/* Tools Section */
+#toolsPage {
+  background: linear-gradient(135deg, #2c2c2c, #1a1a1a);
+  color: #f1f1f1;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#toolsPage::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("bg13.jpg");
+    opacity: 0.08;
+    z-index: 0;
+}
+
+.toolsContainer {
+  position: relative;  
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+}
+
+.toolsContainer h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #070707;
+  position: relative;
+  display: inline-block;
+}
+
+.toolsContainer h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #a9a9a9, #1a1a1a);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.toolsList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+.toolsList li {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px 30px;
+  font-size: 1.1rem;
+  color: #070707;
+  min-width: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.toolsList i {
+    font-size: 1.5rem;
+    color: #f1f1f1;
+    transition: transform 0.3s ease;
+}
+
+.toolsList li:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.toolsList li:hover i {
+  transform: scale(1.15);
+}
+
+.toolsList i {
+  font-size: 1.6rem;
+  color: #070707;
+}
+
+.icon-svg {
+  width: 26px;
+  height: 26px;
+  vertical-align: middle;
+}
+
+.toolsList li img {
+  width: 24px;
+  height: 24px;
+  transition: filter 0.3s ease;
+}
+
+.toolsList li:hover img {
+    transform: scale(1.15);
+}
+
+/* Footer atau Contact Page */
+#contactPage {
+    background: linear-gradient(135deg,#333,#111);
+    color: #e4e4e4;
+    padding: 60px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.footerContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+.footerTitle {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.footerSubtitle {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    color: #ddd;
+}
+/* Contact Info Grid */
+.contactInfo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 40px;
+    justify-items: center;
+}
+.contactItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    text-align: left;
+}
+.contactItem i {
+    font-size: 1.8rem;
+    color: #fff;
+    min-width: 30px;
+}
+.contactItem h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.2rem;
+    color: #fff;
+}
+.contactItem p {
+    margin: 0;
+    line-height: 1.4
+}
+.socialItem p i {
+    margin-right: 8px;
+    color: #fff;
+}
+
+/* RESPONSIVE DESIGN */
+/* Device Tablet */
+@media (max-width: 992px) {
+    .homeWrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .homeLeftColumn {
+        order: -1;
+    }
+
+    .ulNavbar {
+        gap: 20px;
+        font-size: large;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+}
+/* Device Smartphone */
+@media (max-width: 768px) {
+    .navbarContain {
+    justify-content: flex-start;
+    height: 70px;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+    color: #111;
+    margin-right: 15px;
+    z-index: 1000;
+  }
+
+  .navbarContain h1 {
+    flex-grow: 1;
+    text-align: center;
+  }
+
+  .ulNavbar {
+   display: flex;
+   flex-direction: column;
+   background: linear-gradient(135deg,#333,#111);
+   position: absolute;
+   top: 70px;
+   left : -100%;
+   width: 100%;
+   padding: 20px;
+   z-index: 999;
+   transition: left 0.4s ease;
+  }
+
+    .ulNavbar.show {
+    left : 0;
+    transition: left 0.4s ease;
+  }
+
+  .homeWrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .profilePict {
+    width: 200px;
+    height: 200px;
+  }
+
+  .contentSE {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .projectGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .projectCard img {
+    height: 180px;
+  }
+
+  .contactInfo {
+    grid-template-columns: 1fr;
+  }
+
+  .toolsList {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .toolsList li {
+    width: 100%;
+  }
+
+}
+/* Device Small Smartphone */
+@media (max-width: 480px) {
+  h1, h2, h3 {
+    font-size: 1rem;
+  }
+
+  .profilePict {
+    width: 150px;
+    height: 150px;
+  }
+
+  .btn {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+
+  .card {
+    padding: 20px;
+    font-size: 0.9rem;
+  }
+
+  .experienceRole strong {
+    font-size: 1rem;
+  }
+
+  .experiencePeriod {
+    font-size: 0.8rem;
+  }
+
+  .projectCard h3 {
+    font-size: 1rem;
+  }
+
+  .footerTitle {
+    font-size: 1.5rem;
+  }
+
+  .footerSubtitle {
+    font-size: 0.9rem;
+  }
+}
+
+/* Project Section Decoration */
+/* Garis dekoratif di bawah judul My Projects */
+.projectTitle {
+    position: relative;
+    display: inline-block;
+    font-size: 2rem;
+    margin-bottom: 50px;
+    color: #070707;
+}
+
+.projectTitle::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #333, #777);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Hover efek untuk Project Card */
+.projectCard {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.projectCard:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.projectCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.projectCard:hover img {
+    transform: scale(1.08);
+}
+
+.projectCard p {
+    margin: 0 20px 15px;
+    color: #333;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.projectCard .viewBtn {
+    display: inline-block;
+    margin: 0 20px 20px;
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #333, #666);
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-radius: 20px;
+    transition: background 0.3s ease;
+}
+
+.projectCard .viewBtn:hover {
+    background: linear-gradient(135deg, #111, #333);
+}
+
+/* Tombol "Back to Top */
+#backToTop {
+    position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 18px;
+  cursor: pointer;
+  display: none;
+  transition: opacity 0.3s ease;
+}
+#backToTop:hover {
+  background: #333;
+}
+
+/* Efek Fade-in */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
